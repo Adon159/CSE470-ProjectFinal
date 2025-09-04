@@ -1,3 +1,5 @@
+//AddToCartButton
+
 "use client";
 import { Product } from "@/sanity.types";
 import { Button } from "./ui/button";

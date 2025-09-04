@@ -1,3 +1,4 @@
+// carticon work
 "use client";
 import useStore from "@/store";
 import { ShoppingBag } from "lucide-react";

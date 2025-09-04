@@ -1,3 +1,4 @@
+//wishlist
 "use client";
 
 import useStore from "@/store";
