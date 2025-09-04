@@ -1,3 +1,5 @@
+// server side actions
+
 "use server";
 
 import stripe from "@/lib/stripe";
