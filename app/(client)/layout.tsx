@@ -5,10 +5,10 @@ import { ClerkProvider } from "@clerk/nextjs";
 
 export const metadata: Metadata = {
   title: {
-    template: "%s - Shopcart online store",
-    default: "Shopcart online store",
+    template: "%s - Deal Ano online store",
+    default: "DealAno online store",
   },
-  description: "Shopcart online store, Your one stop shop for all your needs",
+  description: "Deal Ano You Shop, You Win",
 };
 
 export default function RootLayout({
